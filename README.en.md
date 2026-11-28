@@ -12,7 +12,16 @@ Compare mercenaries, skills, relics and observed team builds, or plan your own s
 
 Eslabot is an unofficial Windows companion mod for **Eslabong**. It helps with repetitive training and equipment tasks, displays useful information, and compares battle results. This page provides English documentation; the launcher and in-game mod currently use Korean labels.
 
-## What's new in 1.0.49
+## What's new in 1.0.50
+
+- Compatibility update for **Eslabong 0.94.2, Steam public build 26958808**.
+- Checks cover the Werewolf, live balance data, Elite League, gradual unlocks, native fonts and shadows.
+- Prepared the native project font before startup to fix its early load failure.
+- Relic reset dialog closure now waits for pending native portrait refreshes before replacing the hub.
+- Fresh campaigns retain the game's gradual feature unlocks; existing saves keep their native unlock state.
+- Existing feature selection, optional two/four relic slots, settings, saves and shortcuts retained.
+
+### Previous changes in 1.0.49
 
 - Compatibility updates for **Eslabong 0.93.3, Steam public build 26671482**.
 - Checked changed growth, skills, relics, market, battle UI and save/reload contracts.
@@ -62,7 +71,7 @@ The website shows **observed adoption and submitted builds**, not measured win r
 Requirements: **Windows x64 and Eslabong installed through Steam**. The launcher includes its required .NET runtime; no development tools are needed.
 
 1. Start the unmodified game once and save a campaign, then close the game.
-2. Download **[EslabotLauncher-win-x64-1.0.49.zip](https://github.com/Eslabot/eslabot/releases/download/v1.0.49/EslabotLauncher-win-x64-1.0.49.zip)**. On the release page, expand **Assets** and choose this file.
+2. Download **[EslabotLauncher-win-x64-1.0.50.zip](https://github.com/Eslabot/eslabot/releases/download/v1.0.50/EslabotLauncher-win-x64-1.0.50.zip)**. On the release page, expand **Assets** and choose this file.
 3. Extract the **entire ZIP** into a local folder. Do not run it inside the ZIP, move only the EXE, or overwrite your Steam game folder.
 4. Run **에슬라봇 런처.exe** from the extracted folder. There is no installation wizard.
 5. Check the game path. Use **게임 위치** (Game location) if detection fails.
